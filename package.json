@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "backend": "tsx backend/index.ts",
-    "frontend": "npx vite --config vite.config.ts --open"
+    "backend": "tsx backend/index.ts --port 3000",
+    "frontend": "npx vite --config vite.config.ts --open --port 3001"
   },
   "author": "",
   "license": "ISC",
