@@ -1,0 +1,35 @@
+Notes app. You can
+* Add notes
+* Remove notes
+* View your notes from other computers in the same network
+Notes have a title and body
+
+
+
+
+1. persistent data storage - id, title, body, visible
+2. add notes => plus button where they can add a note - title, body and press save
+3. view notes => get request to retrieve all notes where visible is true -> pagination may be required
+4. delete notes => trash icon inline with note that user can click, see confirmation, once confirmed, 
+make put request to update visible to false
+
+sql lite
+
+api endpoints
+- notes 
+    - get => retrieve notes
+    - put => update note
+    - post => create notes
+
+
+
+on page load make a get call to notes display results
+add button to create notes 
+- open a modal where user can add title, body, and save
+- on click of save make post request then invalidate (refetch the notes)
+
+
+each notes will be a card that has a delete button
+- open confirmatin modal on delete make put to change visibility then refetch notes
+
+
